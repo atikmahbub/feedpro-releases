@@ -1,0 +1,5 @@
+{
+  "version": "0.1.14",
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.14/feedpro-0.1.14.zip",
+  "notes": "- Second mobile number in Settings; both numbers print stacked on the memo\n- Receipt rules and bottom message now suit a feed shop (default: Thank you!)\n- Removed the unused Prescription Scan feature"
+}
