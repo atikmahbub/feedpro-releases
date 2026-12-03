@@ -1,5 +1,5 @@
 {
-  "version": "0.1.14",
-  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.14/feedpro-0.1.14.zip",
-  "notes": "- Second mobile number in Settings; both numbers print stacked on the memo\n- Receipt rules and bottom message now suit a feed shop (default: Thank you!)\n- Removed the unused Prescription Scan feature"
+  "version": "0.1.16",
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.16/feedpro-0.1.16.zip",
+  "notes": "- New Settings page design: status at the top, section menu on the left\n- Purchase history reworked; a purchase can be deleted and its payment edited\n- Sell shows which customer rates a sale used\n- The memo can print the customer's previous account"
 }
