@@ -1,5 +1,5 @@
 {
-  "version": "0.1.18",
-  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.18/feedpro-0.1.18.zip",
-  "notes": "- Backup status is now reported to FeedPro support, so problems are spotted sooner"
+  "version": "0.1.19",
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.19/feedpro-0.1.19.zip",
+  "notes": "- Printed memo is now in Bangla, like your paper memo book\n- Two memo copies on one sideways A4 page (customer + shop)\n- Memo shows old due, total, paid and due with amounts\n- Hide price on the memo keeps the total and old due\n- Reprinted memo looks the same as the first print\n- Feed products can have a code, printed on the memo\n- Money is shown as 1,04,000 everywhere\n- Customer page shows total money paid\n- Wholesale memo shows the old due correctly after extra payment"
 }
