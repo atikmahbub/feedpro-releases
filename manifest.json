@@ -1,5 +1,5 @@
 {
-  "version": "0.1.16",
-  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.16/feedpro-0.1.16.zip",
-  "notes": "- New Settings page design: status at the top, section menu on the left\n- Purchase history reworked; a purchase can be deleted and its payment edited\n- Sell shows which customer rates a sale used\n- The memo can print the customer's previous account"
+  "version": "0.1.18",
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.18/feedpro-0.1.18.zip",
+  "notes": "- Backup status is now reported to FeedPro support, so problems are spotted sooner"
 }
