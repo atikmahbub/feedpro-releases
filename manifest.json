@@ -1,5 +1,5 @@
 {
-  "version": "0.1.20",
-  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.20/feedpro-0.1.20.zip",
-  "notes": "- Screens now say মাল (Product) instead of ওষুধ (medicine)"
+  "version": "0.1.24",
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.24/feedpro-0.1.24.zip",
+  "notes": "- Egg types: keep many kinds of egg (Omega 3, Sonali, Duck, Quail). Each has its own stock and price. Type the name when you buy; click \"Add new\" if it is not there.\n- Day-old chicks: buy, keep in stock and sell chicks, counted by the piece.\n- Distributor line and owner name in Settings, printed on the memo.\n- New memo top like your paper memo book, with a paid / due mark.\n- Memo prints on A5 paper. Pick the memo font and size in Settings.\n- Print a memo without the rate or without the amount.\n- Deleted sales go to \"Recently deleted\" and can come back within 30 days.\n- Return eggs, and return part of a feed bag in kg.\n- Fixed: a wholesale bill with due could show as paid on the memo."
 }
