@@ -1,5 +1,5 @@
 {
-  "version": "0.1.26",
-  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.26/feedpro-0.1.26.zip",
-  "notes": "- Sale date: a sale made by hand on an earlier day can now be entered on that day. The memo, reports and dues show it on that day.\n- New checkout panel on the Sell screen: customer, payment and bill total in one place. The Complete button always stays on screen.\n- Bangla screens and the memo now say পণ্য instead of আইটেম.\n- Receive stock: medicine expiry is now optional."
+  "version": "0.1.27",
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.27/feedpro-0.1.27.zip",
+  "notes": "- Receive stock: adding a new medicine now asks what kind it is (liquid, powder, injection, vaccine, tablet/bolus or piece) and its size (100 ml, 1 L, 50 gm, 1 kg). It fills these in from the name where it can.\n- Bottles and packets are sold whole by default. Tick \"Also sell loose\" to sell them by the ml or gm.\n- Receive stock: choosing between pack and single unit (e.g. strip / tablet) is now two buttons instead of a dropdown.\n- The memo now prints medicine units in Bangla (বোতল, প্যাকেট, মিলি, গ্রাম).\n- Deleting a customer, wholesale customer or supplier is now in Settings → Delete records, behind the Manager PIN. Only someone with nothing owed either way can be deleted.\n- A customer whose dues and returns cancel out to ৳0 is now shown as settled and can be deleted."
 }
