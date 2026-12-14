@@ -1,5 +1,4 @@
 {
-  "version": "0.1.29",
-  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.29/feedpro-0.1.29.zip",
-  "notes": "- Customers: a বাকি entered by mistake can now be removed (বাদ দিন) or corrected (ঠিক করুন) without a PIN. Every change is kept in a new \"বাদ দেওয়া বাকি\" tab with the time, reason and counter.\n- Customers are listed by their serial number (০১, ০২ … ১০), then by name.\n- Each sale on a customer's page has \"মেমো খুলুন\" to reprint, return or delete it.\n- Inventory: new type \"অন্যান্য\" for items sold by the piece (e.g. feeding pots) — no kg, priced and counted in পিস.\n- Manager PC: \"স্টক ঠিক করুন\" on a feed item fixes the stock count to what is really in the godown, with a reason.\n- Reports: print or save as PDF — বাকির হিসাব (day, week, month, year), each customer's statement, sales and stock.\n- Sales report shows the customer's name; daily sales summary can be printed.\n- The company box on the feed form is now a searchable list."
+  "version": "0.1.30",
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.30/feedpro-0.1.30.zip"
 }
