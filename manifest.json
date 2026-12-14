@@ -1,4 +1,5 @@
 {
   "version": "0.1.30",
-  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.30/feedpro-0.1.30.zip"
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.30/feedpro-0.1.30.zip",
+  "notes": "- Customers list stays in serial order (০১, ০২, ০৩ …), also while searching.\n- Sell: customer search now shows each customer's address, for retail and wholesale."
 }
