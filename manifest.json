@@ -1,5 +1,5 @@
 {
-  "version": "0.1.30",
-  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.30/feedpro-0.1.30.zip",
-  "notes": "- Customers list stays in serial order (০১, ০২, ০৩ …), also while searching.\n- Sell: customer search now shows each customer's address, for retail and wholesale."
+  "version": "0.1.31",
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.31/feedpro-0.1.31.zip",
+  "notes": "কাস্টমারের বাকির হিসাব এখন ব্যাংক স্টেটমেন্টের মতো\nপ্রতিটি জমা তারিখসহ আলাদা লাইনে দেখায়\nহিসাবের উপরে দোকানের দুটি মোবাইল নম্বরই থাকে"
 }
