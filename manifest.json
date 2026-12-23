@@ -1,5 +1,5 @@
 {
-  "version": "0.1.47",
-  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.47/feedpro-0.1.47.zip",
-  "notes": "স্পেশাল কাস্টমারের প্রোফাইল থেকে বিক্রির মাল ফেরত নেওয়া যাবে (মাল ফেরত বাটন)"
+  "version": "0.1.48",
+  "downloadUrl": "https://github.com/atikmahbub/feedpro-releases/releases/download/v0.1.48/feedpro-0.1.48.zip",
+  "notes": "স্টক রিপোর্টে প্রতিটি মালের শুরুর স্টক, কেনা, ফেরত, বিক্রি আর শেষ স্টক — বস্তা + কেজিতে\nডিম, বাচ্চা আর ওষুধও স্টক রিপোর্টে\nফেরত হওয়া মেমো মুছলে স্টক দুবার যোগ হওয়ার ভুল ঠিক করা হয়েছে"
 }
